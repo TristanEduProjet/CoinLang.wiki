@@ -159,6 +159,8 @@ SHELL := C:/Program Files/Git/bin/sh.exe
 	$(GET) $(GFLAGS) $(SCCS_OUTPUT_OPTION) $<
 ```
 
+<https://ftp.gnu.org/old-gnu/Manuals/make-3.79.1/html_chapter/make_10.html>
+
 * * *
 
 ```make
