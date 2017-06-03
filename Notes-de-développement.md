@@ -15,4 +15,4 @@ J'ai fini par tomber sur les [containers](https://en.wikipedia.org/wiki/Unordere
 # Stockage de des instructions
 Le stockage des instructions composant le programme se fait par un arbre dont l'implémentation est donnée par le professeur.
 
-Il peut-être intéressant de le remplacer par une implémentation plus optimisée (mais pas plus complilqué à utilisée et mettre en place), comme celle de la STL [t*](https://www.gnu.org/software/libc/manual/html_node/Tree-Search-Function.html#Tree-Search-Function).
+Il peut-être intéressant de le remplacer par une implémentation plus optimisée (mais pas plus complilqué à utilisée et mettre en place), comme celle de la STL [t*](https://www.gnu.org/software/libc/manual/html_node/Tree-Search-Function.html).
