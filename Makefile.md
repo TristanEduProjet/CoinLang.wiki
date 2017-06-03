@@ -163,6 +163,22 @@ SHELL := C:/Program Files/Git/bin/sh.exe
 
 * * *
 
+*Debug / Release*
+
+2 solutions :
+* utilisé 2 cibles ayant en dépendance la cible principale
+* utilisé une variable en ligne de commande comme : `make DEBUG=1`, avec le code suivant en début de fichier
+```makefile
+DEBUG ?= 1
+ifeq (DEBUG, 1)
+    CFLAGS =-g3 -gdwarf2 -DDEBUG
+else
+    CFLAGS=-DNDEBUG
+endif
+```
+
+* * *
+
 ```make
 # Fichiers
 # Pas une cible :
