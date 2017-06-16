@@ -5,3 +5,5 @@ Développement
 * [[Makefile]]
 
 T.U. / C.I.
+* [[CircleCI]]
+* [[AppVeyor]]
