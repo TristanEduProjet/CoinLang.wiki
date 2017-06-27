@@ -19,7 +19,9 @@ https://stackoverflow.com/questions/3796927/how-to-git-clone-including-submodule
 https://stackoverflow.com/questions/1777854/git-submodules-specify-a-branch-tag
 https://www.kernel.org/pub/software/scm/git/docs/git-submodule.html
 https://stackoverflow.com/questions/1777854/git-submodules-specify-a-branch-tag
+https://stackoverflow.com/questions/1260748/how-do-i-remove-a-submodule
 
+https://gist.github.com/kyleturner/1563153
 https://chrisjean.com/git-submodules-adding-using-removing-and-updating/
 http://blog.joncairns.com/2011/10/how-to-use-git-submodules/
 https://github.com/blog/2104-working-with-submodules
@@ -101,10 +103,20 @@ git submodule status
 ```
 
 ### Supprimer un sous-module
-Pour supprimer un sous-module, il faut supprimer les 3-4 lignes du module dans `.gitmodules` et `.git/config`.  
-Il reste à supprimer la cache du module (_sans slash à la fin du path du module_) :
+_Il faut supprimer les 3-4 lignes du module dans `.gitmodules` et `.git/config` et le cache du module._
+
+Pour supprimer un sous-module, il n'y a pas de façon "propre".
+Solution ayant fonctionné ici (_sans slash à la fin du path du module_) :
 ```shell
+git deinit -f -- <path/to/submodule>
 git rm --cached <path/to/submodule>
+rm <path/to/submodule>
+```
+Puis retiré la section correspondant au module de `.gitmodules` :
+```
+[submodule "path/to/submodule"]
+	path = path/to/submodule
+	url = https://github.com/user/depot.git
 ```
 Ne pas oublier de commité le résultat.
 
